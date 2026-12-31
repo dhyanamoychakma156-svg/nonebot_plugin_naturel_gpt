@@ -5,7 +5,7 @@
   <br>
   <p><img src="./image/README/NoneBotPlugin.svg" width="240" alt="NoneBotPluginText"></p>
 </div>
-
+ 
 <div align="center">
     ✨ 更人性化(拟人)的GPT聊天Ai插件! ✨<br/>
     🧬 支持多个人格自定义 / 切换 | 尽情发挥你的想象力吧！ ⚙️<br/>
